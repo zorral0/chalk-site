@@ -14,14 +14,14 @@
         <span class="brand-icon">
           <picture>
             <source srcset="img/icon-dark.png" media="(prefers-color-scheme: dark)">
-            <img src="img/icon-light.png" alt="" width="30" height="30">
+            <img src="img/icon-light.png" alt="" width="28" height="28">
           </picture>
         </span>
         <span>Chalk</span>
       </a>
       <nav class="nav-links" aria-label="Main">
-        <a class="nav-hide-mobile" href="#features">Features</a>
-        <a class="nav-hide-mobile" href="#watch">Watch</a>
+        <a class="nav-hide-mobile" href="#gallery">Features</a>
+        <a class="nav-hide-mobile" href="#watch">Apple Watch</a>
         <a href="support.html">Support</a>
         <a href="privacy.html">Privacy</a>
       </nav>
@@ -32,110 +32,140 @@
     <section class="hero">
       <div class="container hero-grid">
         <div>
-          <div class="hero-icon">
-            <picture>
-              <source srcset="img/icon-dark.png" media="(prefers-color-scheme: dark)">
-              <img src="img/icon-light.png" alt="Chalk app icon" width="64" height="64">
-            </picture>
-          </div>
           <h1>Runs and lifts.<br>All on your phone.</h1>
           <p class="hero-lead">A private running and gym log for iPhone and Apple Watch. No account, no feed, no subscription.</p>
           <div class="hero-actions">
-            <a class="btn-primary" href="#features">Explore Chalk</a>
+            <a class="btn-primary" href="#gallery">See the app</a>
             <a class="link-subtle" href="privacy.html">Read the privacy policy &rarr;</a>
           </div>
         </div>
         <div class="hero-media">
-          <div class="phone-frame phone-frame-lg">
-            <img src="img/screen-run.png" alt="Chalk Afternoon Run screen showing a GPS route around Stanley Park, splits, pace, and heart rate" width="780" height="1697">
+          <div class="phone-device phone-device-hero">
+            <div class="phone-screen">
+              <img src="img/screen-run.png" alt="Chalk Long Run screen showing a 14.60 km GPS route around Stanley Park with pace, time, elevation, and pace curve" width="880" height="1912">
+            </div>
           </div>
         </div>
       </div>
     </section>
 
-    <section id="features" class="band band-subtle">
-      <div class="container split">
-        <div class="split-media">
-          <div class="phone-frame">
-            <img src="img/screen-records.png" alt="Chalk personal records screen displaying best times for 400 m, half mile, and 1 km" width="780" height="1697" loading="lazy">
-          </div>
+    <section id="gallery" class="band band-subtle">
+      <div class="container">
+        <div class="section-heading">
+          <h2>Road, track, and gym floor.</h2>
+          <p>Every workout, trend, and personal record on your iPhone.</p>
         </div>
-        <div class="split-copy">
-          <h2>Every route, split, and personal best.</h2>
-          <p>Record outdoor runs with live Apple Maps routes, elevation, and pace, or log treadmill runs using step cadence with manual distance correction.</p>
-          <ul class="feature-points">
-            <li>Automatic best efforts across every classic distance</li>
-            <li>Optional spoken split and workout-step announcements</li>
-            <li>Bluetooth Low Energy heart rate strap support</li>
-            <li>Shoe mileage tracking and shareable workout cards</li>
-          </ul>
+
+        <div class="gallery-grid">
+          <article class="gallery-item">
+            <div class="phone-device">
+              <div class="phone-screen">
+                <img src="img/screen-records.png" alt="Chalk personal records screen displaying fastest times for 400 m, half mile, and 1 km" width="880" height="1912" loading="lazy">
+              </div>
+            </div>
+            <div class="gallery-caption">
+              <h3>Routes and personal bests</h3>
+              <p>Live Apple Maps routes, elevation, splits, spoken cues, and automatic best efforts across classic distances.</p>
+            </div>
+          </article>
+
+          <article class="gallery-item">
+            <div class="phone-device">
+              <div class="phone-screen">
+                <img src="img/screen-training.png" alt="Chalk Training screen showing weekly load compared with recent weeks and a fitness curve" width="880" height="1912" loading="lazy">
+              </div>
+            </div>
+            <div class="gallery-caption">
+              <h3>Training load on-device</h3>
+              <p>Weekly load, fitness curves, heart rate zones, and race time estimates calculated locally from published models.</p>
+            </div>
+          </article>
+
+          <article class="gallery-item">
+            <div class="phone-device">
+              <div class="phone-screen">
+                <img src="img/screen-session.png" alt="Chalk Legs gym session screen with muscle map, lifted volume, and personal record trophy" width="880" height="1912" loading="lazy">
+              </div>
+            </div>
+            <div class="gallery-caption">
+              <h3>Structured gym logging</h3>
+              <p>Programs matched to your equipment, rest timers with Live Activities, muscle maps, and CSV lifting exports.</p>
+            </div>
+          </article>
         </div>
       </div>
     </section>
 
-    <section class="band">
-      <div class="container split split-reverse">
-        <div class="split-copy">
-          <h2>Built for the gym floor, too.</h2>
-          <p>Follow structured lifting programs matched to your equipment, track progressive targets, and see exactly which muscles each session worked.</p>
-          <ul class="feature-points lifting">
-            <li>Sets, reps, supersets, drop sets, and effort ratings</li>
-            <li>Lock Screen and Dynamic Island rest timer controls</li>
-            <li>Automatic personal records and session comparisons</li>
-            <li>Full lifting history export as a CSV spreadsheet</li>
-          </ul>
+    <section id="watch" class="band">
+      <div class="container watch-layout">
+        <div class="watch-stage">
+          <div class="watch-device">
+            <div class="watch-bezel">
+              <img src="img/watch-run.png" alt="Chalk Apple Watch running screen showing 5.47 km distance, 4:51 pace, 28:04 elapsed time, and 171 bpm heart rate" width="416" height="496" loading="lazy">
+            </div>
+          </div>
+          <div class="watch-device">
+            <div class="watch-bezel">
+              <img src="img/watch-gym.png" alt="Chalk Apple Watch lifting screen showing Bench Press set 2 of 4 at 82.5 kg for 8 reps" width="416" height="496" loading="lazy">
+            </div>
+          </div>
         </div>
-        <div class="split-media">
-          <div class="phone-frame">
-            <img src="img/screen-session.png" alt="Chalk Legs gym session screen with muscle map, lifted volume, and personal record trophy" width="780" height="1697" loading="lazy">
+
+        <div class="watch-copy">
+          <h2>Standalone on Apple Watch.</h2>
+          <p>Leave your phone behind. Start a run or gym session straight from your wrist with crisp, glanceable metrics.</p>
+          <div class="cap-list">
+            <div class="cap-item">
+              <strong>GPS runs and lap pacing</strong>
+              <span>Customizable data pages, live splits, running form metrics, and Bluetooth heart rate support.</span>
+            </div>
+            <div class="cap-item">
+              <strong>Set logging and rest timers</strong>
+              <span>Step through weights and reps between sets with haptic alerts when recovery time ends.</span>
+            </div>
+            <div class="cap-item">
+              <strong>Direct WatchConnectivity sync</strong>
+              <span>Completed workouts transfer straight from your watch to your iPhone with no cloud relay.</span>
+            </div>
           </div>
         </div>
       </div>
     </section>
 
-    <section id="watch" class="bento-section band-subtle">
-      <div class="container bento-grid">
-        <div class="panel panel-tall">
-          <div>
-            <h2>Training load without the subscription.</h2>
-            <p>Load, fitness trends, heart rate zones, and race time estimates are calculated directly on your device using published sports science models.</p>
+    <section id="privacy" class="band band-subtle">
+      <div class="container">
+        <div class="section-heading">
+          <h2>Built to stay on your device.</h2>
+          <p>Your training history belongs to you, not a feed or an advertising network.</p>
+        </div>
+
+        <div class="pillars-grid">
+          <div class="pillar pillar-accent">
+            <h3>No account or servers</h3>
+            <p>Open Chalk and start training. There is no sign-up wall, no analytics SDK, no crash reporter, and no remote database.</p>
           </div>
-          <div class="phone-crop">
-            <div class="phone-frame">
-              <img src="img/screen-training.png" alt="Chalk Training screen showing weekly load and fitness curve over a route map" width="780" height="1697" loading="lazy">
-            </div>
+          <div class="pillar">
+            <h3>Optional Apple Health sync</h3>
+            <p>Connect HealthKit when you want to read historical workouts, heart rate, and body metrics, and write new sessions back.</p>
+          </div>
+          <div class="pillar">
+            <h3>Portable exports and backups</h3>
+            <p>Import GPX, TCX, FIT, CSV, or ZIP files locally. Save a full backup file or export your lifting history anytime.</p>
           </div>
         </div>
 
-        <div class="bento-stack">
-          <div class="panel panel-watch">
-            <h3>Standalone on Apple Watch.</h3>
-            <p>Start a run or lifting session straight from your wrist with customizable pages, laps, and automatic sync back to iPhone.</p>
-            <div class="watch-pair">
-              <div class="watch-frame">
-                <img src="img/watch-run.png" alt="Chalk Apple Watch running screen showing distance, pace, elapsed time, and heart rate" width="416" height="496" loading="lazy">
-              </div>
-              <div class="watch-frame">
-                <img src="img/watch-gym.png" alt="Chalk Apple Watch lifting screen showing Bench Press target weight and reps" width="416" height="496" loading="lazy">
-              </div>
-            </div>
+        <div class="facts-bar">
+          <div class="fact">
+            <strong>Free v1.0</strong>
+            <span>No subscriptions or in-app purchases</span>
           </div>
-
-          <div class="panel panel-privacy">
-            <div>
-              <h3>100% on-device. Two-way Apple Health.</h3>
-              <p>Chalk has no servers, no ads, and no analytics SDKs. Sync automatically with Apple Health, import GPX, TCX, FIT, CSV, or ZIP files, and save full local backups anytime.</p>
-            </div>
-            <div class="meta-facts">
-              <div class="meta-fact">
-                <strong>No account</strong>
-                <span>Open and start training</span>
-              </div>
-              <div class="meta-fact">
-                <strong>Free v1.0</strong>
-                <span>iOS 18 and watchOS 11</span>
-              </div>
-            </div>
+          <div class="fact">
+            <strong>iOS 18 and watchOS 11</strong>
+            <span>Built natively for iPhone and Apple Watch</span>
+          </div>
+          <div class="fact">
+            <strong>Zero third-party SDKs</strong>
+            <span>Maps rendered directly by Apple MapKit</span>
           </div>
         </div>
       </div>
