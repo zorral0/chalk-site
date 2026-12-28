@@ -4,87 +4,95 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Support: Chalk</title>
-  <style>
-    :root {
-      color-scheme: light dark;
-      --bg: #f6f6f4;
-      --card: #ffffff;
-      --ink: #161616;
-      --muted: #5c5c5c;
-      --line: rgba(0, 0, 0, 0.08);
-      --accent: #0f766e;
-    }
-    @media (prefers-color-scheme: dark) {
-      :root {
-        --bg: #111111;
-        --card: #1b1b1b;
-        --ink: #f3f3f1;
-        --muted: #a3a3a3;
-        --line: rgba(255, 255, 255, 0.12);
-        --accent: #2dd4bf;
-      }
-    }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", sans-serif;
-      background: var(--bg);
-      color: var(--ink);
-      line-height: 1.6;
-      padding: 40px 20px 64px;
-    }
-    main { max-width: 680px; margin: 0 auto; }
-    a { color: var(--accent); }
-    h1 { font-size: 2rem; letter-spacing: -0.02em; margin: 0 0 6px; }
-    .meta { color: var(--muted); font-size: 0.95rem; margin: 0 0 24px; }
-    .card {
-      background: var(--card);
-      border: 1px solid var(--line);
-      border-radius: 18px;
-      padding: 20px 24px;
-      margin-bottom: 14px;
-    }
-    h2 { font-size: 1.05rem; margin: 0 0 8px; }
-    p { margin: 0 0 10px; }
-    p:last-child { margin-bottom: 0; }
-    .back { display: inline-block; margin-bottom: 16px; text-decoration: none; font-weight: 600; }
-  </style>
+  <meta name="description" content="Help and frequently asked questions for Chalk on iPhone and Apple Watch.">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <main>
-    <a class="back" href="index.html">&larr; Chalk</a>
-    <h1>Support &amp; FAQ</h1>
-    <p class="meta">Help for Chalk on iPhone and Apple Watch.</p>
+  <header class="site-nav">
+    <div class="nav-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-icon">
+          <picture>
+            <source srcset="img/icon-dark.png" media="(prefers-color-scheme: dark)">
+            <img src="img/icon-light.png" alt="" width="30" height="30">
+          </picture>
+        </span>
+        <span>Chalk</span>
+      </a>
+      <nav class="nav-links" aria-label="Main">
+        <a class="nav-hide-mobile" href="index.html#features">Features</a>
+        <a class="nav-hide-mobile" href="index.html#watch">Watch</a>
+        <a href="support.html" aria-current="page">Support</a>
+        <a href="privacy.html">Privacy</a>
+      </nav>
+    </div>
+  </header>
 
-    <section class="card">
-      <h2>Contact support</h2>
-      <p>Need help or found a bug? Email <a href="mailto:sam.toronto2007@gmail.com">sam.toronto2007@gmail.com</a> and include your iPhone model, watch model (if applicable), and iOS version.</p>
+  <main class="doc-main">
+    <div class="doc-header">
+      <h1>Support</h1>
+      <p class="doc-meta">Help for Chalk on iPhone (iOS 18+) and Apple Watch (watchOS 11+).</p>
+    </div>
+
+    <section class="support-contact">
+      <a class="btn-primary" href="mailto:sam.toronto2007@gmail.com">Email Support</a>
+      <p class="support-note">Write to <a href="mailto:sam.toronto2007@gmail.com">sam.toronto2007@gmail.com</a> with your iPhone model, Apple Watch model (if relevant), and iOS version.</p>
     </section>
 
-    <section class="card">
-      <h2>Apple Health setup</h2>
-      <p>Open Chalk, go to <strong>Settings &rarr; Apple Health</strong>, and tap <strong>Turn On</strong>. When iOS asks which data to share, choose <strong>All Recorded Data</strong> so older runs and gym sessions appear. If your workouts do not show up, open the Apple Health app, tap your profile picture, open <strong>Apps &rarr; Chalk</strong>, and verify Workouts and Workout Routes are enabled for all dates.</p>
-    </section>
+    <section class="faq-list" aria-label="Frequently asked questions">
+      <details class="faq-item" open>
+        <summary>How do I set up Apple Health?</summary>
+        <div class="faq-body">
+          Open Chalk, go to <strong>Settings &rarr; Apple Health</strong>, and tap <strong>Turn On</strong>. When iOS asks how much to share, choose <strong>All Recorded Data</strong> so older runs and gym sessions appear. If expected workouts are missing, open the Apple Health app, tap your profile picture, go to <strong>Apps &rarr; Chalk</strong>, and enable Workouts and Workout Routes for all dates.
+        </div>
+      </details>
 
-    <section class="card">
-      <h2>Apple Watch sync</h2>
-      <p>Keep your Apple Watch paired with your iPhone. Open the Chalk app on your watch to record runs or gym sessions independently. When you finish a workout on your watch, it transfers to your iPhone automatically the next time both devices are connected. Check status in <strong>Settings &rarr; Apple Watch</strong>.</p>
-    </section>
+      <details class="faq-item">
+        <summary>How does Apple Watch recording and sync work?</summary>
+        <div class="faq-body">
+          Keep your Apple Watch paired with your iPhone and open Chalk on your watch to record runs or gym sessions independently, with or without your phone nearby. Finished workouts transfer directly to your iPhone automatically the next time both devices connect. Check status and customize watch data pages under <strong>Settings &rarr; Apple Watch</strong>.
+        </div>
+      </details>
 
-    <section class="card">
-      <h2>Bluetooth heart rate straps</h2>
-      <p>Chalk connects to standard Bluetooth Low Energy heart rate straps and armbands. Open <strong>Settings &rarr; Heart Rate Strap</strong>, dampen the sensors, put the strap on, and select it from the list. Note that Apple Watch does not broadcast as a standard Bluetooth strap; use the Chalk Apple Watch app instead.</p>
-    </section>
+      <details class="faq-item">
+        <summary>How do I pair a Bluetooth heart rate strap?</summary>
+        <div class="faq-body">
+          Chalk works with standard Bluetooth Low Energy heart rate straps and armbands. Dampen the sensors, put the strap on, and open <strong>Settings &rarr; Heart Rate Strap</strong> to select it. Note that Apple Watch does not broadcast as a standard Bluetooth strap; use the Chalk Apple Watch app to record heart rate from your wrist instead.
+        </div>
+      </details>
 
-    <section class="card">
-      <h2>Importing workouts and backups</h2>
-      <p>Go to <strong>Settings &rarr; Bring In</strong> to import GPX, TCX, or FIT files, workout CSV exports, Apple Health export ZIPs, or Chalk backup files. Duplicate workouts are skipped automatically, and existing entries are never overwritten.</p>
-    </section>
+      <details class="faq-item">
+        <summary>Which workout files can I import?</summary>
+        <div class="faq-body">
+          Open <strong>Settings &rarr; Bring In</strong> to import GPX, TCX, or FIT files, workout CSV exports, Apple Health export ZIP archives, or Chalk backup files. Duplicate workouts are skipped automatically and existing entries are never overwritten.
+        </div>
+      </details>
 
-    <section class="card">
-      <h2>Backing up your data</h2>
-      <p>Because Chalk keeps everything strictly on your device, save a backup file periodically from <strong>Settings &rarr; Backup &rarr; Save a Copy</strong> to Files or iCloud Drive.</p>
+      <details class="faq-item">
+        <summary>How do I back up or restore my data?</summary>
+        <div class="faq-body">
+          Because Chalk stores everything strictly on your device, save a copy periodically from <strong>Settings &rarr; Backup &rarr; Save a Copy</strong> to Files or iCloud Drive. You can restore a backup anytime from <strong>Settings &rarr; Bring In</strong>.
+        </div>
+      </details>
+
+      <details class="faq-item">
+        <summary>How do spoken cues, rest timers, and Live Activities work?</summary>
+        <div class="faq-body">
+          Enable or disable spoken pace/split announcements and rest-timer sounds in <strong>Settings &rarr; While you train</strong>. During an active run or lifting session, Live Activities display your live clock, pace, or next set and rest timer right on the Lock Screen and Dynamic Island.
+        </div>
+      </details>
     </section>
   </main>
+
+  <footer class="site-footer footer-doc">
+    <div class="footer-inner">
+      <span>Chalk</span>
+      <div class="footer-links">
+        <a href="index.html">Overview</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="mailto:sam.toronto2007@gmail.com">sam.toronto2007@gmail.com</a>
+      </div>
+    </div>
+  </footer>
 </body>
 </html>

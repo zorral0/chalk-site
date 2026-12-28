@@ -4,109 +4,105 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Privacy Policy: Chalk</title>
-  <style>
-    :root {
-      color-scheme: light dark;
-      --bg: #f6f6f4;
-      --card: #ffffff;
-      --ink: #161616;
-      --muted: #5c5c5c;
-      --line: rgba(0, 0, 0, 0.08);
-      --accent: #0f766e;
-    }
-    @media (prefers-color-scheme: dark) {
-      :root {
-        --bg: #111111;
-        --card: #1b1b1b;
-        --ink: #f3f3f1;
-        --muted: #a3a3a3;
-        --line: rgba(255, 255, 255, 0.12);
-        --accent: #2dd4bf;
-      }
-    }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", sans-serif;
-      background: var(--bg);
-      color: var(--ink);
-      line-height: 1.6;
-      padding: 40px 20px 64px;
-    }
-    main { max-width: 680px; margin: 0 auto; }
-    a { color: var(--accent); }
-    h1 { font-size: 2rem; letter-spacing: -0.02em; margin: 0 0 6px; }
-    .meta { color: var(--muted); font-size: 0.95rem; margin: 0 0 24px; }
-    .card {
-      background: var(--card);
-      border: 1px solid var(--line);
-      border-radius: 18px;
-      padding: 20px 24px;
-      margin-bottom: 14px;
-    }
-    h2 { font-size: 1.05rem; margin: 0 0 8px; }
-    p, li { margin: 0 0 8px; }
-    p:last-child, ul:last-child, li:last-child { margin-bottom: 0; }
-    ul { padding-left: 20px; margin-top: 0; }
-    .back { display: inline-block; margin-bottom: 16px; text-decoration: none; font-weight: 600; }
-  </style>
+  <meta name="description" content="How Chalk handles your workouts, routes, and Apple Health data. Everything stays on your device.">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <main>
-    <a class="back" href="index.html">&larr; Chalk</a>
-    <h1>Privacy Policy</h1>
-    <p class="meta">Last updated: December 27, 2026</p>
+  <header class="site-nav">
+    <div class="nav-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-icon">
+          <picture>
+            <source srcset="img/icon-dark.png" media="(prefers-color-scheme: dark)">
+            <img src="img/icon-light.png" alt="" width="30" height="30">
+          </picture>
+        </span>
+        <span>Chalk</span>
+      </a>
+      <nav class="nav-links" aria-label="Main">
+        <a class="nav-hide-mobile" href="index.html#features">Features</a>
+        <a class="nav-hide-mobile" href="index.html#watch">Watch</a>
+        <a href="support.html">Support</a>
+        <a href="privacy.html" aria-current="page">Privacy</a>
+      </nav>
+    </div>
+  </header>
 
-    <section class="card">
-      <h2>Short version</h2>
-      <p>Chalk does not collect, track, sell, or upload your personal data. All workouts, GPS routes, heart rate readings, gym sessions, and settings stay on your iPhone and Apple Watch.</p>
-    </section>
+  <main class="doc-main">
+    <div class="doc-header">
+      <h1>Privacy Policy</h1>
+      <p class="doc-meta">Effective December 27, 2026</p>
+    </div>
 
-    <section class="card">
-      <h2>No accounts, servers, or tracking</h2>
-      <ul>
-        <li>Chalk does not require an account, sign-in, or email address.</li>
-        <li>Chalk does not operate a developer backend or receive your workout data.</li>
-        <li>Chalk contains no advertising SDKs, analytics SDKs, crash-reporting trackers, or third-party data brokers.</li>
+    <p class="doc-summary">
+      The short version: Chalk does not collect, track, sell, or upload your personal data. Every workout, route, heart rate reading, and gym session stays strictly on your iPhone and Apple Watch.
+    </p>
+
+    <section class="doc-section">
+      <h2>No accounts, servers, or trackers</h2>
+      <p>Chalk is built to work entirely on your own devices without a cloud backend.</p>
+      <ul class="doc-list">
+        <li>There is no account, login, or email registration required.</li>
+        <li>There are no developer servers receiving your workouts, location history, or settings.</li>
+        <li>Chalk includes no advertising SDKs, analytics SDKs, crash-reporting trackers, or third-party data brokers.</li>
       </ul>
     </section>
 
-    <section class="card">
-      <h2>Device permissions</h2>
-      <ul>
-        <li><strong>Location:</strong> Used while recording outdoor runs (including in the background during an active workout) to measure distance, pace, and route. Your GPS tracks stay on your device.</li>
-        <li><strong>Motion &amp; Fitness:</strong> Used to read relative altitude (barometer) for elevation gain and step distance for indoor treadmill runs.</li>
-        <li><strong>Bluetooth:</strong> Used optionally to connect to external heart rate straps and armbands while you train.</li>
-        <li><strong>Photos (Add Only):</strong> Used only when you choose to save a workout share image to your Photo Library.</li>
-        <li><strong>Notifications:</strong> Used locally for rest-timer alerts and workout reminders.</li>
-      </ul>
-    </section>
-
-    <section class="card">
+    <section class="doc-section">
       <h2>Apple Health (HealthKit)</h2>
-      <p>If you choose to enable Apple Health, Chalk reads your past running and strength workouts, workout routes, heart rate, age, resting heart rate, and body weight to calculate training load and zones, and saves workouts you record back to Apple Health.</p>
+      <p>Apple Health integration is optional and turned off until you enable it in Settings. If you turn it on, Chalk accesses the following data locally through Apple's HealthKit framework to calculate training load, heart rate zones, and workout summaries:</p>
+      <ul class="doc-list">
+        <li>Workouts and workout routes</li>
+        <li>Heart rate and resting heart rate</li>
+        <li>Date of birth (age) and body weight</li>
+      </ul>
+      <p>When saving is enabled, workouts you record in Chalk are written back to Apple Health so your rings and history stay up to date.</p>
       <p><strong>Your HealthKit data is never sold, shared with third parties, sent to external servers, or used for advertising, marketing, or data mining.</strong></p>
     </section>
 
-    <section class="card">
+    <section class="doc-section">
+      <h2>Device permissions</h2>
+      <ul class="doc-list">
+        <li><strong>Location:</strong> Used during active outdoor runs (including in the background while recording) to measure distance, pace, and route. Your GPS tracks stay on your device.</li>
+        <li><strong>Motion &amp; Fitness:</strong> Used to read relative altitude (barometer) for elevation gain and step distance for indoor treadmill runs.</li>
+        <li><strong>Bluetooth:</strong> Used optionally to connect directly to external Bluetooth Low Energy heart rate straps and armbands while you train.</li>
+        <li><strong>Photos (Add Only):</strong> Used only when you choose to save a workout share image to your Photo Library.</li>
+        <li><strong>Notifications:</strong> Scheduled locally on your device for rest-timer alerts and workout reminders.</li>
+      </ul>
+    </section>
+
+    <section class="doc-section">
       <h2>Apple Watch</h2>
-      <p>Workouts and settings exchanged between your Apple Watch and iPhone travel directly through Apple WatchConnectivity on your paired devices.</p>
+      <p>Workouts, settings, and customization exchanged between your Apple Watch and iPhone transfer directly over Apple WatchConnectivity between your paired devices.</p>
     </section>
 
-    <section class="card">
+    <section class="doc-section">
       <h2>Apple Maps</h2>
-      <p>Interactive maps are provided by Apple MapKit and are subject to Apple's privacy policy. Chalk does not send your workout history to any other mapping provider.</p>
+      <p>Interactive route maps are rendered by Apple MapKit and are governed by Apple's Privacy Policy. Chalk does not send your workout history to any other mapping provider.</p>
     </section>
 
-    <section class="card">
-      <h2>Backups, imports, and deletion</h2>
-      <p>You control your files. Importing GPX, TCX, FIT, CSV, or ZIP archives happens locally on your device. Backups and spreadsheets are created only when you tap export and choose where to save or share them (such as the Files app or iCloud Drive). Deleting a workout or deleting the Chalk app removes its local data from your device.</p>
+    <section class="doc-section">
+      <h2>Imports, backups, and deleting your data</h2>
+      <p>Importing GPX, TCX, FIT, CSV, or ZIP files happens locally on your device. Backups and lifting spreadsheets are created only when you tap export and choose where to save or share them (for example, Files or iCloud Drive).</p>
+      <p>Because there is no account or remote server, deleting a workout removes it from Chalk immediately, and deleting the Chalk app removes all local data stored by the app.</p>
     </section>
 
-    <section class="card">
-      <h2>Contact</h2>
-      <p>If you have questions about this privacy policy, email <a href="mailto:sam.toronto2007@gmail.com">sam.toronto2007@gmail.com</a>.</p>
+    <section class="doc-section">
+      <h2>Changes and contact</h2>
+      <p>If Chalk's privacy practices ever change, this page will be updated before the change takes effect. Chalk will not introduce silent data collection or tracking.</p>
+      <p>Questions about this policy can be sent to <a href="mailto:sam.toronto2007@gmail.com">sam.toronto2007@gmail.com</a>.</p>
     </section>
   </main>
+
+  <footer class="site-footer footer-doc">
+    <div class="footer-inner">
+      <span>Chalk</span>
+      <div class="footer-links">
+        <a href="index.html">Overview</a>
+        <a href="support.html">Support</a>
+        <a href="mailto:sam.toronto2007@gmail.com">sam.toronto2007@gmail.com</a>
+      </div>
+    </div>
+  </footer>
 </body>
 </html>
