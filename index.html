@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Chalk: Run &amp; Lift Log</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f6f6f4;
+      --card: #ffffff;
+      --ink: #161616;
+      --muted: #5c5c5c;
+      --line: rgba(0, 0, 0, 0.08);
+      --accent: #0f766e;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #111111;
+        --card: #1b1b1b;
+        --ink: #f3f3f1;
+        --muted: #a3a3a3;
+        --line: rgba(255, 255, 255, 0.12);
+        --accent: #2dd4bf;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.55;
+      padding: 40px 20px 64px;
+    }
+    main {
+      max-width: 680px;
+      margin: 0 auto;
+    }
+    header {
+      margin-bottom: 28px;
+    }
+    h1 {
+      font-size: 2.2rem;
+      letter-spacing: -0.025em;
+      margin: 0 0 8px;
+    }
+    .lead {
+      font-size: 1.1rem;
+      color: var(--muted);
+      margin: 0;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 22px 24px;
+      margin-bottom: 16px;
+    }
+    h2 {
+      font-size: 1.1rem;
+      margin: 0 0 10px;
+    }
+    ul {
+      margin: 0;
+      padding-left: 20px;
+    }
+    li { margin-bottom: 6px; }
+    nav {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-top: 20px;
+    }
+    a.button {
+      display: inline-block;
+      padding: 11px 18px;
+      border-radius: 12px;
+      text-decoration: none;
+      font-weight: 600;
+      color: var(--accent);
+      background: var(--card);
+      border: 1px solid var(--line);
+    }
+    a.button:hover { opacity: 0.85; }
+    footer {
+      margin-top: 28px;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Chalk</h1>
+      <p class="lead">A private running and gym log for iPhone and Apple Watch. No account, no feed, no subscription.</p>
+    </header>
+
+    <section class="card">
+      <h2>What Chalk tracks</h2>
+      <ul>
+        <li>Outdoor and treadmill runs with GPS routes, pacing, splits, elevation, and optional spoken cues.</li>
+        <li>Gym sessions with structured routines, rest timers, automatic targets, and personal records.</li>
+        <li>Training load, fitness trends, heart rate zones, and race time estimates computed on your device.</li>
+        <li>Standalone Apple Watch recording and optional Bluetooth heart rate strap support.</li>
+        <li>Two-way Apple Health sync plus local import for GPX, TCX, FIT, CSV, and ZIP archives.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Built to stay on your device</h2>
+      <p style="margin:0;color:var(--muted);">Every workout, route, and lift stays strictly on your iPhone and Apple Watch. There is no account to create and no developer server collecting your training history.</p>
+    </section>
+
+    <nav>
+      <a class="button" href="privacy.html">Privacy Policy</a>
+      <a class="button" href="support.html">Support &amp; FAQ</a>
+    </nav>
+
+    <footer>
+      Chalk for iPhone and Apple Watch. Requires iOS 18 or later (and watchOS 11 or later for the companion Watch app).
+    </footer>
+  </main>
+</body>
+</html>

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Support: Chalk</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f6f6f4;
+      --card: #ffffff;
+      --ink: #161616;
+      --muted: #5c5c5c;
+      --line: rgba(0, 0, 0, 0.08);
+      --accent: #0f766e;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #111111;
+        --card: #1b1b1b;
+        --ink: #f3f3f1;
+        --muted: #a3a3a3;
+        --line: rgba(255, 255, 255, 0.12);
+        --accent: #2dd4bf;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.6;
+      padding: 40px 20px 64px;
+    }
+    main { max-width: 680px; margin: 0 auto; }
+    a { color: var(--accent); }
+    h1 { font-size: 2rem; letter-spacing: -0.02em; margin: 0 0 6px; }
+    .meta { color: var(--muted); font-size: 0.95rem; margin: 0 0 24px; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 20px 24px;
+      margin-bottom: 14px;
+    }
+    h2 { font-size: 1.05rem; margin: 0 0 8px; }
+    p { margin: 0 0 10px; }
+    p:last-child { margin-bottom: 0; }
+    .back { display: inline-block; margin-bottom: 16px; text-decoration: none; font-weight: 600; }
+  </style>
+</head>
+<body>
+  <main>
+    <a class="back" href="index.html">&larr; Chalk</a>
+    <h1>Support &amp; FAQ</h1>
+    <p class="meta">Help for Chalk on iPhone and Apple Watch.</p>
+
+    <section class="card">
+      <h2>Contact support</h2>
+      <p>Need help or found a bug? Email <a href="mailto:sam.toronto2007@gmail.com">sam.toronto2007@gmail.com</a> and include your iPhone model, watch model (if applicable), and iOS version.</p>
+    </section>
+
+    <section class="card">
+      <h2>Apple Health setup</h2>
+      <p>Open Chalk, go to <strong>Settings &rarr; Apple Health</strong>, and tap <strong>Turn On</strong>. When iOS asks which data to share, choose <strong>All Recorded Data</strong> so older runs and gym sessions appear. If your workouts do not show up, open the Apple Health app, tap your profile picture, open <strong>Apps &rarr; Chalk</strong>, and verify Workouts and Workout Routes are enabled for all dates.</p>
+    </section>
+
+    <section class="card">
+      <h2>Apple Watch sync</h2>
+      <p>Keep your Apple Watch paired with your iPhone. Open the Chalk app on your watch to record runs or gym sessions independently. When you finish a workout on your watch, it transfers to your iPhone automatically the next time both devices are connected. Check status in <strong>Settings &rarr; Apple Watch</strong>.</p>
+    </section>
+
+    <section class="card">
+      <h2>Bluetooth heart rate straps</h2>
+      <p>Chalk connects to standard Bluetooth Low Energy heart rate straps and armbands. Open <strong>Settings &rarr; Heart Rate Strap</strong>, dampen the sensors, put the strap on, and select it from the list. Note that Apple Watch does not broadcast as a standard Bluetooth strap; use the Chalk Apple Watch app instead.</p>
+    </section>
+
+    <section class="card">
+      <h2>Importing workouts and backups</h2>
+      <p>Go to <strong>Settings &rarr; Bring In</strong> to import GPX, TCX, or FIT files, workout CSV exports, Apple Health export ZIPs, or Chalk backup files. Duplicate workouts are skipped automatically, and existing entries are never overwritten.</p>
+    </section>
+
+    <section class="card">
+      <h2>Backing up your data</h2>
+      <p>Because Chalk keeps everything strictly on your device, save a backup file periodically from <strong>Settings &rarr; Backup &rarr; Save a Copy</strong> to Files or iCloud Drive.</p>
+    </section>
+  </main>
+</body>
+</html>
